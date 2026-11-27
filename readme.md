@@ -13,7 +13,7 @@ Text: "BeingAnimeLover — Dive into Manga & Manhwa"
 - Featured Manhwa
 
 [ CATEGORIES ]
-- Action, Romance, Adventure, etc.
+- Action, Romance, Adventure, Horror, etc.
 
 [ LIST ALL ]
 - Grid of manga/manhwa cards
